@@ -1,0 +1,6 @@
+/.phpunit.cache
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
